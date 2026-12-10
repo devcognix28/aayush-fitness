@@ -42,6 +42,19 @@ export default async function Home() {
         </div>
         <EnquiryTrialForm plans={plans.map((p) => p.name)} />
       </section>
+
+      <footer className="mt-20 border-t border-white/10 pt-6">
+        <div className="flex flex-col items-center justify-between gap-3 text-sm text-brand-grey sm:flex-row">
+          <p>© {new Date().getFullYear()} Aayush Fitness Centre. All rights reserved.</p>
+          <span
+            aria-label="Website developed by DevCognix"
+            className="inline-flex items-center gap-2 rounded-full border border-brand-orange/30 bg-brand-charcoal px-3 py-1.5 text-xs font-semibold tracking-wide text-brand-white"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-brand-orange" aria-hidden="true" />
+            DevCognix
+          </span>
+        </div>
+      </footer>
     </main>
   );
 }
